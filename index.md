@@ -23,6 +23,6 @@ iPhone でネタをピン留めすると、Apple Watch に送られます。Watc
 使える機能は変わりません。すべての機能は無料で使えます。
 
 ## お問い合わせ
-[お問い合わせフォーム]({{FORM_URL}})からご連絡ください。
+[お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSd2RWIK7ET9phQS_-ALfUHw9f8TA85Lsj0Q5BQvw6yBrioyTA/viewform)からご連絡ください。
 
 [プライバシーポリシー](privacy.html)

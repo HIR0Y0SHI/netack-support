@@ -28,4 +28,4 @@ Netack（ネタック、以下「本アプリ」）は、利用者の情報を�
 内容を変える時は、このページを更新し、最終更新日を改めます。
 
 ## お問い合わせ
-[お問い合わせフォーム]({{FORM_URL}})からご連絡ください。
+[お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSd2RWIK7ET9phQS_-ALfUHw9f8TA85Lsj0Q5BQvw6yBrioyTA/viewform)からご連絡ください。
