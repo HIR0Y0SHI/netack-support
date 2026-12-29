@@ -17,7 +17,7 @@ iPhone のバックアップ（iCloud バックアップ、またはパソコン
 Apple Intelligence に対応した iPhone で、Apple Intelligence をオンにしている時だけ出ます。ほかの機能はすべて使えます。
 
 **Apple Watch にネタが出ない**
-iPhone でネタをピン留めすると、Apple Watch に送られます。Watch が近くにない時は、次につながった時に届きます。
+iPhone でネタをブックマークすると、Apple Watch に送られます。Watch が近くにない時は、次につながった時に届きます。
 
 **応援（アプリ内課金）をすると何か変わりますか？**
 使える機能は変わりません。すべての機能は無料で使えます。
